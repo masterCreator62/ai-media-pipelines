@@ -4,6 +4,8 @@
 
 **Result.** Every weapon is described in Python and built in Blender through its Python API, run by an AI agent over the official Blender MCP server, rendered from four angles for review, exported and imported into Roblox Studio. **17 weapons, 85 skin kits, 20 arenas**; the game's self-test suite passes **86/86** in Studio, plus **41** offline logic checks.
 
+*Update, December 2026:* the arsenal has grown to 22 weapons, and the game, Sugar Bloom, went public on Roblox on December 7. See the main README.
+
 ![Before and after: hand-refined silhouettes](media/weapons_before_after.jpg)
 
 ## How it works

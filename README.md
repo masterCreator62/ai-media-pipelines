@@ -10,11 +10,32 @@ I build automated content factories with AI coding agents (Claude Code): a scrip
 
 | | Pipeline | What it produces | Output so far |
 |---|---|---|---|
-| 1 | [Game news video factory](01-game-news-video-factory/) | News Shorts and 8–9 min long videos from official press kits: script → AI narration → animated infographics → captions → procedural music → automated QA → scheduled upload | 49 videos rendered in 4 days; 20 published or scheduled on the channel |
-| 2 | [Music lyric Shorts](02-music-lyric-shorts/) | Vertical Shorts for an AI-music channel, with sung lyrics synced on screen by speech recognition and alignment | 30 Shorts produced and scheduled (3 a day) |
-| 3 | [Local image generation](03-local-image-generation/) | Free, offline image generation (covers, icons, game art) with batch jobs and a licence log | 155 images; commercial-safe Apache-2.0 models only |
-| 4 | [Blender → Roblox 3D pipeline](04-blender-to-roblox-3d-pipeline/) | Procedural game weapons modelled in code, rendered for review, imported into a Roblox game with automated checks | 17 weapons, 85 skin kits, 86/86 in-engine self-tests |
+| 1 | [Game news video factory](01-game-news-video-factory/) | News Shorts and 8–9 min long videos from official press kits: script → AI narration → animated infographics → captions → procedural music → automated QA → scheduled upload | 68 videos rendered since November 19, 2026; 64 published or scheduled on the channel |
+| 2 | [Music lyric Shorts](02-music-lyric-shorts/) | Vertical Shorts for an AI-music channel, with sung lyrics synced on screen by speech recognition and alignment | 60+ Shorts, plus a full-album video, a 3-hour mix and one music video a day |
+| 3 | [Local image generation](03-local-image-generation/) | Free, offline image generation (covers, icons, game art) with batch jobs and a licence log | 400+ images; commercial-safe Apache-2.0 models only |
+| 4 | [Blender → Roblox 3D pipeline](04-blender-to-roblox-3d-pipeline/) | Procedural game weapons modelled in code, rendered for review, imported into a Roblox game with automated checks | 22 weapons with 6 skin rarities each, in a game that is now live (see below) |
 | 5 | [Live system map](05-live-system-map/) | A 2D/3D "city" visualising an AI agent workstation, rebuilt every 10 minutes from live logs | Runs unattended via Windows Task Scheduler |
+
+## Featured game: Sugar Bloom (Roblox)
+
+[Play on Roblox](https://www.roblox.com/games/130029142104592) · [Discord](https://discord.gg/tTmb2wrrvx) · [YouTube](https://www.youtube.com/channel/UCLS0bKs7XWBHZcuAMA6x8rA) · [TikTok](https://www.tiktok.com/@sugarbloomgame) · [Instagram](https://www.instagram.com/playsugarbloom/)
+
+A garden game with a team shooter inside it. You grow a candy garden, and its flowers drop weapons and skins; you take them into Garden Wars, a shooter with 20 arenas and four modes (free-for-all, team deathmatch, king of the hill, capture the flag). It went public on Roblox on December 7, 2026.
+
+I have built it alone with Claude Code since mid-November 2026. The agent writes the Luau code in a Rojo project; I set the rules, play it, and decide what stays. What is in the game:
+
+- 22 weapons and 9 classes, with balance numbers checked by simulation scripts before they go into the code
+- weapon meshes generated in Blender from Python, 6 skin rarities per weapon, each with its own model
+- a raid boss, weekend events, 54 achievements and battles of up to 20 v 20, with bots filling empty slots
+- a kill announcer voiced with a local TTS model (Qwen3-TTS) and music synthesised in code, so there are no licensed tracks
+- 25 self-test suites that run inside Roblox Studio, and a register of past bugs that is checked before every release
+- a Discord server in 27 languages and short gameplay videos cut from bot matches recorded in the game
+
+The game's source is private.
+
+## Also running
+
+[Historical Facts DYK](https://www.youtube.com/@HistoricalFactsDYK): a documentary channel about great battles in chronological order. Each day the pipeline makes one film and two Shorts from a fact-checked script: narration by one consistent voice (Qwen3-TTS, run locally), paintings in a 19th-century academic style from ComfyUI, animated maps, battle sound design and a loudness check. English is the main version; a Russian version is rendered alongside it. 7 days so far: 21 videos in each language.
 
 ## How I work
 
@@ -25,7 +46,7 @@ I build automated content factories with AI coding agents (Claude Code): a scrip
 
 ## Stack
 
-Python (Pillow, NumPy, edge-tts) · ffmpeg (filter graphs, libass, two-pass loudnorm, Media Foundation H.264) · ComfyUI (Z-Image-Turbo, FLUX.1 schnell) · Blender Python API + Blender MCP · Roblox Studio, Rojo, Luau · three.js · browser automation of YouTube Studio · Claude Code with custom skills and sub-agents · local LLMs (LM Studio, OpenAI-compatible router)
+Python (Pillow, NumPy, edge-tts, Qwen3-TTS) · ffmpeg (filter graphs, libass, two-pass loudnorm, Media Foundation H.264) · ComfyUI (Z-Image-Turbo, FLUX.1 schnell) · Blender Python API + Blender MCP · Roblox Studio, Rojo, Luau · three.js · browser automation of YouTube Studio · Claude Code with custom skills and sub-agents · local LLMs (LM Studio, OpenAI-compatible router)
 
 ## Certifications
 
