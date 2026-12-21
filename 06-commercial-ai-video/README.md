@@ -1,0 +1,55 @@
+# Commercial AI video: ads, characters, bilingual Shorts
+
+Finished samples made in December 2026. Brands, people and characters here are invented for the portfolio. Every file is a 720p preview with a visible watermark and an individual invisible mark; clean masters go to clients after payment.
+
+## NINE LIVES: an animated character and a concert show
+
+![NINE LIVES preview](media/nine_lives.webp)
+
+A ginger rock cat DJs on a festival main stage. One hero goes the whole way from a drawing to a 3D model, animation and the final cut, and keeps the same look in every shot.
+
+- hero concept from an image model, then a 3D model from that concept
+- Blender: rig, hand animation at the decks, stage, lasers, smoke, fire and crowd
+- the equaliser on the desk moves with the real spectrum of the track
+- AI finishing pass over the render, 16:9 and 9:16 versions
+
+The crowd and fireworks shots in the intro are from Pexels; the track is my own.
+
+[Watch the preview, 30 s](media/nine_lives.mp4)
+
+## Product ads without a shoot
+
+| NORD ROAST coffee | ARKTIK thermos |
+|---|---|
+| ![NORD ROAST preview](media/nord_roast.webp) | ![ARKTIK preview](media/arktik.webp) |
+| 20 s vertical ad. [Watch](media/nord_roast.mp4) | Marketplace product video in 9:16. [Watch](media/arktik.mp4) |
+
+The shape of the product and the text on the pack are checked frame by frame, because image models like to distort both.
+
+## Nika: a recurring AI presenter
+
+![Nika preview](media/nika.webp)
+
+One face, one voice, any scene, with lip-synced speech in Russian and English. Useful for a store, an app or a channel that needs the same presenter every week. [Watch](media/nika.mp4)
+
+## Hooks for a mobile game
+
+| Hiding the game from mum | A win on the bus |
+|---|---|
+| ![Hook 1 preview](media/game_hook_1.webp) | ![Hook 2 preview](media/game_hook_2.webp) |
+| [Watch](media/game_hook_1.mp4) | [Watch](media/game_hook_2.mp4) |
+
+Two 10-second skits in the style of phone videos, written to test which opening holds a viewer. No actors, no location.
+
+## One history Short in two languages
+
+| English | Russian |
+|---|---|
+| ![English preview](media/history_en.webp) | ![Russian preview](media/history_ru.webp) |
+| [Watch](media/history_en.mp4) | [Watch](media/history_ru.mp4) |
+
+The road to Megiddo, from my history channel: fact-checked script, narration, paintings in one style, word-by-word captions. The second language is rendered from the same material.
+
+## Rights
+
+© 2026 Sergey. All rights reserved: no copying, editing, reposting or model training without written permission. Removing the watermark or the author information does not change that.

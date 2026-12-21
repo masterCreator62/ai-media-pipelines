@@ -1,8 +1,8 @@
 # AI Media Automation — Portfolio
 
-https://github.com/user-attachments/assets/3ab74ae0-32d4-42d3-9153-ea2551377e1b
+[![Demo video preview](media/portfolio_demo.webp)](media/portfolio_demo.mp4)
 
-**Demo video, 2:08** ([full-HD file](media/portfolio_demo.mp4)) — the pipelines at work: a one-line request becomes a rendered Short, QA blocks a broken render until it is fixed, then music Shorts, local image generation and Blender → Roblox weapons. AI voice (edge-tts).
+**Demo video, 2:08** ([watermarked 720p file](media/portfolio_demo.mp4)) — the pipelines at work: a one-line request becomes a rendered Short, QA blocks a broken render until it is fixed, then music Shorts, local image generation and Blender → Roblox weapons. AI voice (edge-tts).
 
 **Sergey** · AI-native media engineer ("vibe coder") · Python · ffmpeg · LLM agents · Blender · Roblox/Luau
 
@@ -15,6 +15,15 @@ I build automated content factories with AI coding agents (Claude Code): a scrip
 | 3 | [Local image generation](03-local-image-generation/) | Free, offline image generation (covers, icons, game art) with batch jobs and a licence log | 400+ images; commercial-safe Apache-2.0 models only |
 | 4 | [Blender → Roblox 3D pipeline](04-blender-to-roblox-3d-pipeline/) | Procedural game weapons modelled in code, rendered for review, imported into a Roblox game with automated checks | 22 weapons with 6 skin rarities each, in a game that is now live (see below) |
 | 5 | [Live system map](05-live-system-map/) | A 2D/3D "city" visualising an AI agent workstation, rebuilt every 10 minutes from live logs | Runs unattended via Windows Task Scheduler |
+| 6 | [Commercial AI video](06-commercial-ai-video/) | Product ads, an animated 3D character, a recurring AI presenter, game hooks and a bilingual Short | 8 watermarked samples, December 2026 |
+
+## New: commercial AI video
+
+| NINE LIVES, 3D character show | NORD ROAST, product ad | Nika, AI presenter | Game hook |
+|---|---|---|---|
+| ![NINE LIVES](06-commercial-ai-video/media/nine_lives.webp) | ![NORD ROAST](06-commercial-ai-video/media/nord_roast.webp) | ![Nika](06-commercial-ai-video/media/nika.webp) | ![Game hook](06-commercial-ai-video/media/game_hook_2.webp) |
+
+[All samples](06-commercial-ai-video/). Previews carry a visible and an invisible watermark; clean masters go to clients.
 
 ## Featured game: Sugar Bloom (Roblox)
 
