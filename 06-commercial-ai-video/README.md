@@ -17,6 +17,14 @@ The crowd and fireworks shots in the intro are from Pexels; the track is my own.
 
 [Watch the preview, 30 s](media/nine_lives.mp4)
 
+## Miniature St. Petersburg: 3D street inside live footage
+
+![Miniature St. Petersburg preview](media/miniature_petersburg.webp)
+
+A miniature St. Petersburg street, with a canal, the Admiralty and a moving tram, built in 3D on the floor of a palace hall in live footage. The original camera was recovered to within 0.2-0.4 pixels, then the shot got a new camera move with matched shadows, depth of field, motion blur and grain. The woman's appearance is unchanged. Blender and Python, one evening, no paid generation. Source footage: Pexels.
+
+[Watch the preview, 5 s](media/miniature_petersburg.mp4)
+
 ## Product ads without a shoot
 
 | NORD ROAST coffee | ARKTIK thermos |
