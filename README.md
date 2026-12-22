@@ -8,6 +8,22 @@
 
 I build automated content factories with AI coding agents (Claude Code): a script or a JSON brief goes in, a finished, fact-checked, branded video, image set or game asset comes out, together with upload metadata. Everything below runs on one consumer PC (RTX 3060 Ti, 8 GB VRAM) at near-zero running cost.
 
+## New: commercial AI video
+
+Eight finished works, December 2026. Click a preview to open the video.
+
+| NINE LIVES, 3D character show | NORD ROAST, product ad | ARKTIK, marketplace video | Nika, AI presenter |
+|---|---|---|---|
+| [![NINE LIVES](06-commercial-ai-video/media/nine_lives.webp)](06-commercial-ai-video/media/nine_lives.mp4) | [![NORD ROAST](06-commercial-ai-video/media/nord_roast.webp)](06-commercial-ai-video/media/nord_roast.mp4) | [![ARKTIK](06-commercial-ai-video/media/arktik.webp)](06-commercial-ai-video/media/arktik.mp4) | [![Nika](06-commercial-ai-video/media/nika.webp)](06-commercial-ai-video/media/nika.mp4) |
+
+| Game hook: a win on the bus | Game hook: hiding from mum | History Short, English | History Short, Russian |
+|---|---|---|---|
+| [![Game hook 2](06-commercial-ai-video/media/game_hook_2.webp)](06-commercial-ai-video/media/game_hook_2.mp4) | [![Game hook 1](06-commercial-ai-video/media/game_hook_1.webp)](06-commercial-ai-video/media/game_hook_1.mp4) | [![History EN](06-commercial-ai-video/media/history_en.webp)](06-commercial-ai-video/media/history_en.mp4) | [![History RU](06-commercial-ai-video/media/history_ru.webp)](06-commercial-ai-video/media/history_ru.mp4) |
+
+[How each one was made](06-commercial-ai-video/). Previews carry a visible and an invisible watermark; clean masters go to clients.
+
+## All pipelines
+
 | | Pipeline | What it produces | Output so far |
 |---|---|---|---|
 | 1 | [Game news video factory](01-game-news-video-factory/) | News Shorts and 8–9 min long videos from official press kits: script → AI narration → animated infographics → captions → procedural music → automated QA → scheduled upload | 68 videos rendered since November 19, 2026; 64 published or scheduled on the channel |
@@ -16,14 +32,6 @@ I build automated content factories with AI coding agents (Claude Code): a scrip
 | 4 | [Blender → Roblox 3D pipeline](04-blender-to-roblox-3d-pipeline/) | Procedural game weapons modelled in code, rendered for review, imported into a Roblox game with automated checks | 22 weapons with 6 skin rarities each, in a game that is now live (see below) |
 | 5 | [Live system map](05-live-system-map/) | A 2D/3D "city" visualising an AI agent workstation, rebuilt every 10 minutes from live logs | Runs unattended via Windows Task Scheduler |
 | 6 | [Commercial AI video](06-commercial-ai-video/) | Product ads, an animated 3D character, a recurring AI presenter, game hooks and a bilingual Short | 8 watermarked samples, December 2026 |
-
-## New: commercial AI video
-
-| NINE LIVES, 3D character show | NORD ROAST, product ad | Nika, AI presenter | Game hook |
-|---|---|---|---|
-| ![NINE LIVES](06-commercial-ai-video/media/nine_lives.webp) | ![NORD ROAST](06-commercial-ai-video/media/nord_roast.webp) | ![Nika](06-commercial-ai-video/media/nika.webp) | ![Game hook](06-commercial-ai-video/media/game_hook_2.webp) |
-
-[All samples](06-commercial-ai-video/). Previews carry a visible and an invisible watermark; clean masters go to clients.
 
 ## Featured game: Sugar Bloom (Roblox)
 
