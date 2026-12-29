@@ -15,7 +15,7 @@ A ginger rock cat DJs on a festival main stage. One hero goes the whole way from
 
 The crowd and fireworks shots in the intro are from Pexels; the track is my own.
 
-[Watch the preview, 30 s](media/nine_lives.mp4)
+[Watch 1080p master on YouTube (30 s, EN)](https://youtu.be/JpujODY0lc4) · [Local 720p preview](media/nine_lives.mp4)
 
 ## Miniature St. Petersburg: 3D street inside live footage
 
@@ -23,7 +23,7 @@ The crowd and fireworks shots in the intro are from Pexels; the track is my own.
 
 A miniature St. Petersburg street, with a canal, the Admiralty and a moving tram, built in 3D on the floor of a palace hall in live footage. The original camera was recovered to within 0.2-0.4 pixels, then the shot got a new camera move with matched shadows, depth of field, motion blur and grain. The woman's appearance is unchanged. Blender and Python, one evening, no paid generation. Source footage: Pexels.
 
-[Watch the preview, 5 s](media/miniature_petersburg.mp4)
+[Watch 1080p Before/After on YouTube (13 s, EN)](https://youtu.be/9KtCFPxshfA) · [Local 5 s preview](media/miniature_petersburg.mp4)
 
 ## Product ads without a shoot
 
@@ -32,7 +32,9 @@ A miniature St. Petersburg street, with a canal, the Admiralty and a moving tram
 | ![NORD ROAST preview](media/nord_roast.webp) | ![ARKTIK preview](media/arktik.webp) |
 | 20 s vertical ad. [Watch](media/nord_roast.mp4) | Marketplace product video in 9:16. [Watch](media/arktik.mp4) |
 
-The shape of the product and the text on the pack are checked frame by frame, because image models like to distort both.
+Workflow: stills generated and approved first, cheap 480p motion tests next, 1080p renders only for selected shots, followed by music sync and mobile-safe typography. Note: in the ARKTIK concept test, the thermos cap shifts slightly across cuts. For real client packaging that requires exact geometry, those shots use 3D product renders or image-locked compositing.
+
+Watch NORD ROAST in 1080p on YouTube: [English version](https://youtube.com/shorts/XluxoQDXju0) · [Russian version](https://youtube.com/shorts/DUhlK0gEDTA). Full interactive portfolio: [sergeykorzhakov.pages.dev](https://sergeykorzhakov.pages.dev).
 
 ## Nika: a recurring AI presenter
 
