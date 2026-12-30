@@ -34,7 +34,7 @@ A miniature St. Petersburg street, with a canal, the Admiralty and a moving tram
 
 Workflow: stills generated and approved first, cheap 480p motion tests next, 1080p renders only for selected shots, followed by music sync and mobile-safe typography. Note: in the ARKTIK concept test, the thermos cap shifts slightly across cuts. For real client packaging that requires exact geometry, those shots use 3D product renders or image-locked compositing.
 
-Watch NORD ROAST in 1080p on YouTube: [English version](https://youtube.com/shorts/XluxoQDXju0) · [Russian version](https://youtube.com/shorts/DUhlK0gEDTA). Full interactive portfolio: [sergeykorzhakov.pages.dev](https://sergeykorzhakov.pages.dev).
+Watch NORD ROAST in 1080p on YouTube: [English version](https://youtube.com/shorts/XluxoQDXju0) · [Russian version](https://youtube.com/shorts/DUhlK0gEDTA). Full interactive portfolio: [korzhakov.com](https://korzhakov.com).
 
 ## Nika: a recurring AI presenter
 
