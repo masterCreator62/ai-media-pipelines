@@ -1,12 +1,12 @@
 # Sergey Korzhakov | AI Video Production & Automated Media Pipelines
 
 **Senior Video Editor · AI Video Director · Media Automation Engineer**  
-**[Portfolio Website: sergeykorzhakov.pages.dev](https://sergeykorzhakov.pages.dev)** · Minsk, Belarus (UTC+3 · Remote worldwide)  
+**[Portfolio Website: korzhakov.com](https://korzhakov.com)** · Minsk, Belarus (UTC+3 · Remote worldwide)  
 [korzhakovsergeywork@gmail.com](mailto:korzhakovsergeywork@gmail.com) · [YouTube](https://www.youtube.com/@sergeykorzhakov-ai) · [LinkedIn](https://www.linkedin.com/in/sergeykorzhakov-ai/) · Telegram `@SergeySergeevichBusiness`
 
 I direct and edit commercial AI videos, 3D+AI hybrid visuals, and automated content pipelines. My workflow combines 8+ years of video editing (since 2018), Blender 5.3 staging and camera tracking, current AI video models, and Python/FFmpeg/Claude Code automation with automated quality checks before delivery.
 
-> **Showreel 2026 (39 s, 16:9):** [Watch on YouTube](https://youtu.be/62M35xej4kM) · **Interactive Portfolio & Before/After Sliders:** [sergeykorzhakov.pages.dev](https://sergeykorzhakov.pages.dev)
+> **Showreel 2026 (39 s, 16:9):** [Watch on YouTube](https://youtu.be/62M35xej4kM) · **Interactive Portfolio & Before/After Sliders:** [korzhakov.com](https://korzhakov.com)
 
 ---
 
@@ -92,6 +92,6 @@ All pipelines run on a single workstation (RTX 3060 Ti, 8 GB VRAM) with Python, 
 
 ## Contact
 
-Website: [sergeykorzhakov.pages.dev](https://sergeykorzhakov.pages.dev) · Email: [korzhakovsergeywork@gmail.com](mailto:korzhakovsergeywork@gmail.com) · LinkedIn: [linkedin.com/in/sergeykorzhakov-ai](https://www.linkedin.com/in/sergeykorzhakov-ai/) · YouTube: [@sergeykorzhakov-ai](https://www.youtube.com/@sergeykorzhakov-ai) · Telegram: `@SergeySergeevichBusiness`
+Website: [korzhakov.com](https://korzhakov.com) · Email: [korzhakovsergeywork@gmail.com](mailto:korzhakovsergeywork@gmail.com) · LinkedIn: [linkedin.com/in/sergeykorzhakov-ai](https://www.linkedin.com/in/sergeykorzhakov-ai/) · YouTube: [@sergeykorzhakov-ai](https://www.youtube.com/@sergeykorzhakov-ai) · Telegram: `@SergeySergeevichBusiness`
 
 © 2026 Sergey Korzhakov. Portfolio review only; all rights reserved.
